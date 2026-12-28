@@ -1,7 +1,7 @@
 name = "Scheduled Announcer"
 description = "Announces boss spawns, full moons, rifts, and kill counts"
 author = ""
-version = "1.0.1"
+version = "1.0.2"
 forumthread = ""
 
 icon_atlas = "modicon.xml"
@@ -39,7 +39,7 @@ configuration_options =
     },
     {
         name = "sa_announce_full_moon",
-        label = "Announce full moon / lunar storm",
+        label = "Announce moon phases / lunar storm",
         options = {
             { description = "On", data = true },
             { description = "Off", data = false },

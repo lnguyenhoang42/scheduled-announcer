@@ -9,6 +9,8 @@ Yes, the icon is misspelled, but no one's gonna notice unless you're told about 
 You can find the config here:
 https://github.com/lnguyenhoang42/scheduled-announcer/blob/main/modoverrides.lua
 
+For a local mod, `modoverrides.lua` belongs in the server cluster folder and its key must match the mod folder name (`scheduled-announcer`). For a Workshop mod, use the Workshop ID as the key.
+
 ## Features
 
 ### Can be disabled via config if too cluttered
