@@ -11,6 +11,47 @@ https://github.com/lnguyenhoang42/scheduled-announcer/blob/main/modoverrides.lua
 
 For a local mod, `modoverrides.lua` belongs in the server cluster folder and its key must match the mod folder name (`scheduled-announcer`). For a Workshop mod, use the Workshop ID as the key.
 
+## Installation
+
+### Local mod
+
+1. Download the mod and place its folder in your Don't Starve Together `mods` folder as `scheduled-announcer`:
+
+   - **Download ZIP:** On the GitHub page, click **Code** → **Local** → **Download ZIP**. Extract the ZIP, rename the extracted `scheduled-announcer-main` folder to `scheduled-announcer`, and move it into your `mods` folder.
+   - **Git clone:** From inside your `mods` folder, run:
+
+     ```sh
+     git clone https://github.com/lnguyenhoang42/scheduled-announcer.git scheduled-announcer
+     ```
+
+   The `mods` folder is usually inside your Steam library at `Steam\steamapps\common\...`. The final path should look like:
+
+   - Steam client: `Steam\steamapps\common\Don't Starve Together\mods\scheduled-announcer`
+   - Dedicated server: `Steam\steamapps\common\Don't Starve Together Dedicated Server\mods\scheduled-announcer`
+
+2. Enable the mod:
+
+   - **Hosted game:** Open **Host Game** → **Mods** → enable **Scheduled Announcer**. Configure its options there if desired.
+   - **Dedicated server:** Add the mod to your server cluster's `modoverrides.lua`:
+
+     ```lua
+     return {
+         ["scheduled-announcer"] = {
+             enabled = true,
+             configuration_options = {},
+         },
+     }
+     ```
+
+     The full default configuration is available in [`modoverrides.lua`](modoverrides.lua).
+
+### Steam Workshop
+
+1. Subscribe to the Workshop version, or add its Workshop ID to `dedicated_server_mods_setup.lua` on a dedicated server.
+2. Enable it in your server cluster's `modoverrides.lua` using the Workshop ID as the key instead of `scheduled-announcer`.
+
+This is a server-only mod, so clients do not need to install it.
+
 ## Features
 
 ### Can be disabled via config if too cluttered

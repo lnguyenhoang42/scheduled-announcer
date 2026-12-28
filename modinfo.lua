@@ -1,5 +1,5 @@
 name = "Scheduled Announcer"
-description = "Announces boss spawns, full moons, rifts, and kill counts"
+description = "v1.0.2 - Announces boss spawns, full moons, rifts, and kill counts"
 author = ""
 version = "1.0.2"
 forumthread = ""
